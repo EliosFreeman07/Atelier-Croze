@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/*----- HEADER ---- */
+
+#imgPrincipale {
+    background: url(images/foret1.jpg) no-repeat fixed 50% 50%;
+    background-size: cover;
+    height: 900px;
+}
+
+#logo {
+    width: 500px;
+    height: 250px;
+}
+
+.logo {
+   text-align: center;
+   padding-top: 12rem;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 8vh;
+    height: 6rem;
+    width: 70%;
+    margin: auto;
+    border-radius: 20px;
+    background-color: #f8d19d;
+    list-style: none;
+    margin-top: 5rem;
+}
+
+/* nav li a{
+    text-decoration: none;
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 1.8rem;
+    color: #4f3d19;
+    font-weight: bold;
+}
+
+nav li a:hover {
+    color: black;
+    border-bottom: solid 3px black;
+    padding: 5px;
+} */
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 1.8rem;
+    color: #4f3d19;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    transform: scaleX(0);          /* invisible */
+    transform-origin: left;        /* animation depuis la gauche */
+    transition: transform 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    transform: scaleX(1);          /* visible */
+}
+
+.active {
+    color: black;
+}
+
+nav a:hover {
+    color: black;
+}
+
+/*----- MAIN ---- */
+main {
+    background: #e7b77945;
+}
+
+.galerie-header h2 {
+    text-align: center;
+    padding-top: 3rem;
+    font-size: 3rem;
+}
+.galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    min-height: 300px;
+}
+
+.galerie-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.galerie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.galerie-card img {
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+.galerie-info {
+    padding: 1rem;
+}
+.titre {
+    font-size: 1.6rem;
+}
+.prix {
+    font-size: 1.4rem;
+    font-weight: bold;
+    /* color: #4f3d19; */
+}
+
+#galerieVide {
+    text-align: center;
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #666;
+    padding: 50px 0;
+    display: none;
+}
+
+
+/*----- FOOTER ---- */
+
+footer {
+    padding: 4rem 0 2rem 8rem;
+    background: #f9d8ad;
+}
+
+footer h1 {
+    font-family: "Amarante", serif;
+    font-size: 1.7rem;
+    padding-bottom: 1.6rem;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+    font-family: "Amarante", serif;
+    font-size: 1.2rem;
+}
+
+footer p {
+    font-family: "Amarante", serif;
+    font-size: 1.2rem;
+    padding-top: 0.7rem;
+}
+
+html {
+    scroll-behavior: smooth; /* scroll fluide */
+}
+
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    font-size: 25px;
+    text-decoration: none;
+    background: #3333339e;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+}

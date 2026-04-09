@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | Atelier Croze</title>
+    <link rel="stylesheet" href=".\galerieTest.css">
+    <link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Amarante&family=Dancing+Script:wght@400..700&family=New+Rocker&family=Rye&display=swap" rel="stylesheet">
+</head>
+<body>
+    <body id="top">
+
+    <header>
+        <div id="imgPrincipale">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo de l'Atelier Croze" id="logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="accueil.html">ACCUEIL</a></li>
+                    <li><a href="atelier.html">L'ATELIER</a></li>
+                    <li><a href="actualite.html">Actualités/Marchés</a></li>
+                    <li><a href="galerie.html" class="active">GALERIE</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="galerie-container">
+        <section class="galerie-header">
+            <h2>Découvrez ma collection</h2>
+        </section>
+
+        <!-- Filtres/recherche (optionnel) -->
+        <!-- <section class="galerie-filtres">
+            <input type="text" id="searchBar" placeholder="Rechercher...">
+            <select id="sortSelect">
+                <option value="recent">Plus récents</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+            </select>
+        </section> -->
+
+        <!-- Grille de photos (remplie dynamiquement par JavaScript) -->
+        <section class="galerie-grid" id="galerieGrid">
+            <!-- <figure class="galerie-card">
+                <img src="images/vinyles/Gainsbourg.jpg" alt="">
+                <figcaption class="galerie-info">
+                    <h3 class="titre">Gainsbourg</h3>
+                    <p class="prix">50€</p>
+                </figcaption>
+            </figure> -->
+        </section>
+
+    <!-- Message si galerie vide -->
+        <div id="galerieVide">
+            <p>Aucun article pour le moment.</p>
+        </div>
+</main>
+
+<!-- Modal pour voir en grand (optionnel) -->
+<!-- <div id="modal" class="modal" style="display:none;">
+    <span class="close">&times;</span>
+    <div class="modal-content">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-info">
+            <h2 id="modalTitre"></h2>
+            <p id="modalDescription"></p>
+            <p id="modalPrix"></p>
+        </div>
+    </div>
+</div> -->
+
+    <footer>
+        <h1>Artisan d'objets CROZE</h1>
+        <a href="mail@ateliercroze.fr">mail@ateliercroze.fr</a>
+        <p>N°Siret: 1234567891011</p>
+        <a href="#top" class="scroll-top">𖤂</a>
+    </footer>
+
+    <script src="galerie.js"></script>
+</body>
+</html>
